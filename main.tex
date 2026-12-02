@@ -1,0 +1,85 @@
+%% =====================================================================
+%%  NMUS Lab letterhead -- content test sheet (not a cover letter)
+%%  Chinese / English / punctuation / symbols / math / font styles
+%%  Compile with XeLaTeX:  latexmk main.tex
+%%  See README.md for a cover-letter example.
+%% =====================================================================
+\documentclass{nmusletter}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\newcommand{\testsection}[1]{%
+  \par\vspace{2.2mm}%
+  {\color{nmusnavy}\large\bfseries #1}\par
+  \vspace{1.4mm}%
+}
+
+\begin{document}
+
+\begin{center}
+  {\color{nmusnavy}\fontsize{18.5}{22}\selectfont\bfseries 字体与符号测试}\\[0.7mm]
+  {\color{nmusgray}\fontsize{11}{14}\selectfont Typeface and Symbol Input Test}\\[0.3mm]
+  {\color{nmusgray}\fontsize{8.6}{10.5}\selectfont 南信醫聲 · NMUS Lab LaTeX 模板内容测试页}
+\end{center}
+
+\vspace{2.6mm}
+
+{\fontsize{10.6}{13.9}\selectfont
+\raggedright
+\setlength{\parskip}{2.6pt}
+
+\testsection{一、中文测试}
+
+简体中文：南京信息工程大学 · 南信医声（非线性与医学超声实验室），主要从事非线性声学、医学超声与声操控研究。
+
+繁體中文：南京信息工程大學 · 南信醫聲（非線性與醫學超聲實驗室），主要從事非線性聲學、醫學超聲與聲操控研究。
+
+中英混排：实验室现有教师 2 人、研究生 2 人，研究方向主要包括非线性声学（Nonlinear Acoustics）与\nobreak 医学超声（Medical Ultrasound）。
+
+\testsection{二、English test}
+
+The quick brown fox jumps over the lazy dog. Pack my box with five dozen liquor jugs.
+
+Typography: “double quotes”, ‘single quotes’, en–dash, em—dash, ellipsis…, 1/2, 3.14, 10\textsuperscript{6}, H\textsubscript{2}O.
+
+Accents: café, naïve, Zürich, señor, façade, smørrebrød, Ægir, œuvre, Straße, Ça va.
+
+Fonts: Regular / \textbf{Bold} / \textit{Italic} / \textbf{\textit{Bold Italic}}；中文：宋体、\textbf{黑体}、\textit{楷体}。
+
+\testsection{三、标点与特殊字符}
+
+中文标点：，\,。\,、\,；\,：\,？\,！
+
+中文引号与括号：“\hspace{0.25em}”\quad ‘\hspace{0.25em}’\quad （\hspace{0.25em}）\quad 【\hspace{0.25em}】\quad 《\hspace{0.25em}》\quad 〈\hspace{0.25em}〉
+
+中文符号：——\,……\,·\,～\,｜\,／\,＼
+
+西文标点：, . ; : ? ! “ ” ‘ ’ ( ) [ ] — – … ·
+
+ASCII：\verb!@ # $ % & * + - = / \ | ~ ^ _ { } [ ] < > ` ' "!
+
+\vspace{0.4mm}
+\noindent\begin{tabular}{@{}p{15mm}p{0.85\textwidth}@{}}
+货币 & € £ ¥ \$ ¢ \\
+箭头 & $\leftarrow$ $\rightarrow$ $\uparrow$ $\downarrow$ $\leftrightarrow$ $\Rightarrow$ $\Leftrightarrow$ \\
+其他 & © ® ™ § ¶ † ‡ ° ′ ″ ‰ • … \\
+\end{tabular}
+
+\testsection{四、数学与科学符号}
+
+希腊字母：$\alpha\ \beta\ \gamma\ \delta\ \varepsilon\ \theta\ \lambda\ \mu\ \pi\ \sigma\ \varphi\ \omega\ \Gamma\ \Delta\ \Theta\ \Lambda\ \Xi\ \Pi\ \Sigma\ \Phi\ \Omega$
+
+关系与运算：$a \le b$，$a \ne b$，$a \approx b$，$a \equiv b$，$a \propto b$，$x \pm y$，$x \times y$，$x \div y$，$\infty$，$\partial$，$\nabla$。
+
+公式：$\int_{0}^{\infty} e^{-x^{2}}\,\mathrm{d}x=\sqrt{\pi}/2$；$\sum_{n=1}^{\infty} n^{-2}=\pi^{2}/6$。
+
+化学与单位：2H$_2$ + O$_2$ $\rightarrow$ 2H$_2$O；25.0 $\pm$ 0.5 °C；$f_0$ = 5 MHz；10$^{-3}$ Pa·s；$\lambda$ = 1.5 mm。
+
+\vspace{2.2mm}
+{\centering\fontsize{8.4}{10.2}\selectfont\color{nmusgray}%
+\textcopyright\ Menyang Gong \textbar\ Powered by Menyang Gong \& GNU General Public License v2.0\par}
+
+}
+
+\end{document}
